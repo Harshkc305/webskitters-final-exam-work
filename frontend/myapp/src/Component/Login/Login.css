@@ -1,0 +1,78 @@
+.Login{
+    background-image: linear-gradient(292deg, rgba(150, 150, 150, 0.03) 0%, rgba(150, 150, 150, 0.03) 20%,rgba(151, 151, 151, 0.03) 20%, rgba(151, 151, 151, 0.03) 40%,rgba(215, 215, 215, 0.03) 40%, rgba(215, 215, 215, 0.03) 60%,rgba(254, 254, 254, 0.03) 60%, rgba(254, 254, 254, 0.03) 80%,rgba(112, 112, 112, 0.03) 80%, rgba(112, 112, 112, 0.03) 100%),linear-gradient(62deg, rgba(34, 34, 34, 0.03) 0%, rgba(34, 34, 34, 0.03) 20%,rgba(171, 171, 171, 0.03) 20%, rgba(171, 171, 171, 0.03) 40%,rgba(206, 206, 206, 0.03) 40%, rgba(206, 206, 206, 0.03) 60%,rgba(210, 210, 210, 0.03) 60%, rgba(210, 210, 210, 0.03) 80%,rgba(69, 69, 69, 0.03) 80%, rgba(69, 69, 69, 0.03) 100%),linear-gradient(314deg, rgba(235, 235, 235, 0.03) 0%, rgba(235, 235, 235, 0.03) 20%,rgba(254, 254, 254, 0.03) 20%, rgba(254, 254, 254, 0.03) 40%,rgba(178, 178, 178, 0.03) 40%, rgba(178, 178, 178, 0.03) 60%,rgba(211, 211, 211, 0.03) 60%, rgba(211, 211, 211, 0.03) 80%,rgba(73, 73, 73, 0.03) 80%, rgba(73, 73, 73, 0.03) 100%),linear-gradient(32deg, rgba(182, 182, 182, 0.01) 0%, rgba(182, 182, 182, 0.01) 12.5%,rgba(208, 208, 208, 0.01) 12.5%, rgba(208, 208, 208, 0.01) 25%,rgba(178, 178, 178, 0.01) 25%, rgba(178, 178, 178, 0.01) 37.5%,rgba(143, 143, 143, 0.01) 37.5%, rgba(143, 143, 143, 0.01) 50%,rgba(211, 211, 211, 0.01) 50%, rgba(211, 211, 211, 0.01) 62.5%,rgba(92, 92, 92, 0.01) 62.5%, rgba(92, 92, 92, 0.01) 75%,rgba(56, 56, 56, 0.01) 75%, rgba(56, 56, 56, 0.01) 87.5%,rgba(253, 253, 253, 0.01) 87.5%, rgba(253, 253, 253, 0.01) 100%),linear-gradient(247deg, rgba(103, 103, 103, 0.02) 0%, rgba(103, 103, 103, 0.02) 12.5%,rgba(240, 240, 240, 0.02) 12.5%, rgba(240, 240, 240, 0.02) 25%,rgba(18, 18, 18, 0.02) 25%, rgba(18, 18, 18, 0.02) 37.5%,rgba(38, 38, 38, 0.02) 37.5%, rgba(38, 38, 38, 0.02) 50%,rgba(246, 246, 246, 0.02) 50%, rgba(246, 246, 246, 0.02) 62.5%,rgba(9, 9, 9, 0.02) 62.5%, rgba(9, 9, 9, 0.02) 75%,rgba(167, 167, 167, 0.02) 75%, rgba(167, 167, 167, 0.02) 87.5%,rgba(86, 86, 86, 0.02) 87.5%, rgba(86, 86, 86, 0.02) 100%),linear-gradient(90deg, hsl(194,0%,10%),hsl(194,0%,10%));
+    padding-top: 80px;
+    padding-bottom: 80px;
+}
+.login-container{
+    max-width: 500px;
+    min-height: 500px;
+    margin: 100px auto;
+    padding: 20px;
+    background-color: rgba(85, 87, 86, 0.657);
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgb(0, 0, 0);
+}
+.login-container h2{
+    color: aliceblue;
+    font-family: "Comfortaa", sans-serif;
+    font-size: 50px;
+    text-align: center;
+    margin-top: 10px;
+    margin-bottom: 10px;
+
+}
+.form-group{
+    min-width: 400px;
+}
+.form-group label{
+    font-family: "Comfortaa", sans-serif;
+    color: aliceblue;
+}
+.form-group span{
+    color: rgb(184, 56, 56) !important;
+}
+.llogo{
+    display: flex;
+    justify-content: space-between; 
+    padding-top: 20px;
+    padding-bottom: 20px;  
+}
+.icon {
+    color:aliceblue;
+    margin-right: 10px; 
+}
+.icon:hover{
+  transform: scale(1.1);
+  transition: 0.4s ease;
+}
+
+
+
+.login-btn{
+    
+    font-family: "Comfortaa", sans-serif;
+    position: relative;
+    padding: 0 45px;
+    text-align: center;
+    display: inline-block;
+    color: #ffffff;
+    border-radius: 60px;
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 50px;
+    overflow: hidden;
+    
+    transition: all 0.5s;
+    z-index: 1;
+    background-image: linear-gradient( -30deg, rgb(193, 101, 221) 0%, rgb(92, 39, 254) 100%);
+
+}
+.login-btn:hover{
+    color: #010000 !important;
+    background-image: linear-gradient( -30deg, rgb(92, 39, 254) 0%, rgb(193, 101, 221) 100%);
+}
+.rl{
+    font-family: "Comfortaa", sans-serif;
+    color: rgb(249, 252, 252);
+    font-size: 20px;
+}
